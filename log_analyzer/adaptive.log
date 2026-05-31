@@ -1,0 +1,29 @@
+[2026-05-31 10:45:00.001][EM  ][MAIN][INFO ] Execution Management starting active applications.
+[2026-05-31 10:45:00.015][EM  ][PROC][INFO ] Process 'ara::com::Daemon' started with PID 1020.
+[2026-05-31 10:45:00.110][COM ][MAIN][INFO ] SOME/IP Routing Engine initialized on network interface eth0 (192.168.7.2).
+[2026-05-31 10:45:00.150][EM  ][PROC][INFO ] Process 'LidarService' started with PID 1101.
+[2026-05-31 10:45:00.180][EM  ][PROC][INFO ] Process 'DrivePlanner' started with PID 1102.
+[2026-05-31 10:45:00.210][EM  ][PROC][INFO ] Process 'HmiApp' started with PID 1103.
+[2026-05-31 10:45:00.550][LIDR][SRVC][INFO ] LidarService offering SOME/IP Service [ID: 0x1024, Instance: 0x0001].
+[2026-05-31 10:45:00.610][ADPC][PROXY][INFO ] DrivePlanner discovering SOME/IP Service [ID: 0x1024].
+[2026-05-31 10:45:00.635][COM ][SD  ][INFO ] SOME/IP SD: Find received for Service 0x1024. Sending Offer.
+[2026-05-31 10:45:00.680][ADPC][PROXY][INFO ] DrivePlanner successfully matched Service 0x1024. Subscribing to event 'ObjectCloud'.
+[2026-05-31 10:45:00.700][COM ][BIND][INFO ] IPC binding established between Client (PID 1102) and SOME/IP Daemon.
+[2026-05-31 10:45:01.000][HMI ][BUFF][INFO ] HmiApp subscribed to vehicle speed updates via SOME/IP Service [ID: 0x00A2].
+[2026-05-31 10:45:02.012][LIDR][DATA][DEBUG] LidarService publishing frame 1420. Point cloud size: 65535 points.
+[2026-05-31 10:45:02.015][ADPC][CTRL][DEBUG] DrivePlanner processed Lidar frame 1420. No obstacles detected.
+[2026-05-31 10:45:03.012][LIDR][DATA][DEBUG] LidarService publishing frame 1421. Point cloud size: 65410 points.
+[2026-05-31 10:45:03.016][ADPC][CTRL][DEBUG] DrivePlanner processed Lidar frame 1421. No obstacles detected.
+[2026-05-31 10:45:03.504][COM ][NET ][ERROR] Network socket error (TCP RST received from Gateway 192.168.7.1).
+[2026-05-31 10:45:03.506][COM ][MAIN][FATAL] SOME/IP Routing Engine encountered unrecoverable socket failure. Exiting.
+[2026-05-31 10:45:03.510][EM  ][PROC][WARN ] Process 'ara::com::Daemon' (PID 1020) terminated unexpectedly with exit code 1.
+[2026-05-31 10:45:03.612][LIDR][COM ][FATAL] ara::com IPC socket disconnected. Lost communication with SOME/IP Daemon.
+[2026-05-31 10:45:03.615][LIDR][MAIN][ERROR] Application exception caught: Broken pipe during Event publish. Terminating.
+[2026-05-31 10:45:03.618][EM  ][PROC][INFO ] Process 'LidarService' (PID 1101) terminated with exit code 255.
+[2026-05-31 10:45:03.702][ADPC][COM ][FATAL] Proxy detected loss of ara::com Daemon. Cannot recover subscription 'ObjectCloud'.
+[2026-05-31 10:45:03.705][ADPC][EXEC][FATAL] Critical safety violation: Sensor stream lost. Force terminating application.
+[2026-05-31 10:45:03.710][EM  ][PROC][INFO ] Process 'DrivePlanner' (PID 1102) terminated with exit code 1.
+[2026-05-31 10:45:04.002][HMI ][STRM][ERROR] SOME/IP payload read error: connection closed by peer daemon.
+[2026-05-31 10:45:04.010][EM  ][PROC][INFO ] Process 'HmiApp' (PID 1103) terminated with exit code 0.
+[2026-05-31 10:45:04.100][PHM ][MON ][ERROR] Health Monitoring alert: Function Group 'Driving' processes failed.
+[2026-05-31 10:45:04.105][SM  ][STATE][WARN ] Triggering Emergency Transition to Function Group State: 'SafeState'.
